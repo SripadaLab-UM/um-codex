@@ -41,7 +41,7 @@ ruff
 # Reproducible environments, notebooks and dashboards. Notebooks: the
 # kernel and headless execution only (Quarto and `jupyter nbconvert` use
 # these); no Jupyter server, JupyterLab or Notebook.
-uv==0.12.22
+uv==0.13.4
 ipykernel==7.4.0
 jupyter-client==8.10.0
 jupyter-core==5.9.1
